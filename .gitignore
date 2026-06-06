@@ -1,0 +1,35 @@
+# Original source material kept locally for research and copyright reasons.
+/references/sources/
+
+# Local environment and secrets.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Editors and operating systems.
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Temporary output.
+*.log
+tmp/
+temp/
+
