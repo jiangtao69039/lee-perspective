@@ -31,23 +31,11 @@
 
 ## 安装
 
-### Codex / Agent Skills
+对支持 Skill 的 Agent 说：
 
-将仓库克隆到个人 skills 目录：
-
-```bash
-git clone <repository-url> ~/.agents/skills/lee-perspective
+```text
+请帮我安装 https://github.com/jiangtao69039/lee-perspective 这个skill
 ```
-
-也可以把本目录复制到 Agent 所使用的 skills 目录。安装后重新启动会话，让 Agent 重新发现 Skill。
-
-### Claude Code
-
-```bash
-git clone <repository-url> ~/.claude/skills/lee-perspective
-```
-
-不同客户端的 Skill 目录可能不同。核心要求是保留完整目录结构，并确保入口文件名为 `SKILL.md`。
 
 ## 目录结构
 
@@ -67,16 +55,6 @@ lee-perspective/
 
 不包含原始素材的限制是：使用者无法在本仓库中逐篇核对完整原文，也不能仅依靠本仓库重新生成全部研究结果。
 
-## 质量检查
-
-本项目不依赖第三方 Python 包。运行：
-
-```bash
-python3 scripts/quality_check.py SKILL.md
-```
-
-检查项包括心智模型数量、模型局限、表达 DNA、诚实边界、内在张力和来源结构。
-
 ## 使用边界
 
 - 具体股票、指数、行业和宏观事件必须结合最新可靠资料分析。
@@ -84,14 +62,3 @@ python3 scripts/quality_check.py SKILL.md
 - 语料中的收益案例和人物自述未经第三方审计。
 - 角色模拟应明确标注“非本人观点”，避免造成身份混淆。
 - 本项目只用于研究、学习和思维框架参考。
-
-## 数据与版权
-
-该 Skill 的研究基础为 405 篇文章，覆盖时间为 2024-08-15 至 2026-06-06。公开仓库仅保留提炼后的 Skill、统计索引和研究笔记，不分发采集得到的完整文章、评论及图片。
-
-原始内容的著作权归各自权利人所有。仓库中的来源链接仅用于说明研究依据。
-
-## 致谢
-
-本 Skill 由 [女娲 · Skill造人术](https://github.com/alchaincyf/nuwa-skill) 辅助生成。
-
